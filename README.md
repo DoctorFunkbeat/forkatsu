@@ -4,7 +4,7 @@
 
 <a href="https://katsu104.atabook.org/"><img width="70" height="70" alt="Untitled619_20261211094346" src="https://github.com/user-attachments/assets/b387c910-5e49-4c82-aa4e-ec251ae7d6ce" />
 ♪
-<a href="https://doctorfunkbeatdaitensai.straw.page/"><img width="70" height="70" alt="Untitled619_20261211094528" src="https://github.com/user-attachments/assets/44534084-73dc-4e27-8a39-54c633ae7ef3" />
+<a href="https://en.pronouns.page/@katsu104"><img width="70" height="70" alt="Untitled619_20261211094528" src="https://github.com/user-attachments/assets/44534084-73dc-4e27-8a39-54c633ae7ef3" />
 ♪
 <a href="https://doctorfunkbeatdaitensai.straw.page/"><img width="70" height="70" alt="Untitled619_20261211094644" src="https://github.com/user-attachments/assets/95fb4e08-6036-463c-9a34-aa7845d514b7" />
 
