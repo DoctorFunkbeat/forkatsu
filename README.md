@@ -17,5 +17,7 @@ ${{\color{#E6AFBF}\normalsize{\textsf{𝐊𝐚𝐭𝐬𝐮}}}}$
 ♪
 ${{\color{#E6AFBF}\normalsize{\textsf{𝐚𝐧𝐲 𝐩𝐫𝐨𝐧𝐨𝐮𝐧𝐬 ,,}}}}$
 
+[𝐠𝐢𝐟𝐭𝐞𝐝 𝐟𝐫𝐨𝐦 𝐊𝐢𝐲𝐨 ^^](https://github.com/DoctorFunkbeat)
+
 ![GIF image](https://github.com/user-attachments/assets/07d15c3c-b390-43a5-bdbd-9b9dfd7e4990)
 
